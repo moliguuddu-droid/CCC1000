@@ -1,0 +1,8 @@
+{
+  "appId": "com.ccc.thousand",
+  "appName": "CCC 1000",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
